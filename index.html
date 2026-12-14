@@ -217,7 +217,33 @@ main{padding:8px 16px 60px}
   <div class="active" id="active"></div>
 </div></div>
 
+<!-- gedolim-hub:start -->
+<style>
+body.hub .tools,body.hub #tabs,body.hub #subtabs,body.hub .ctx,body.hub #main{display:none}
+#erahub{display:none;max-width:1200px;margin:0 auto;padding:22px 16px 40px}body.hub #erahub{display:block}
+#erahub h2{font-size:1.6rem;margin:4px 0 4px;color:#1e1b4b}#erahub .lead{margin:0 0 18px;color:#555;font-size:1.02rem}
+.eras{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.era{position:relative;overflow:hidden;text-align:right;border-radius:22px;padding:20px 20px 16px;color:#fff;min-height:190px;display:flex;flex-direction:column;
+  text-decoration:none;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 58%,#000));
+  box-shadow:0 6px 0 color-mix(in srgb,var(--c) 55%,#000),0 14px 24px rgba(31,35,64,.16);transition:.16s}
+.era:hover{transform:translateY(-4px) rotate(-.4deg);filter:saturate(1.15)}
+.era:active{transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--c) 55%,#000)}
+.era .em{position:absolute;left:12px;bottom:-14px;font-size:96px;line-height:1;opacity:.3;transform:rotate(-12deg)}
+.era .y{font-size:13px;font-weight:700;opacity:.9}
+.era b{font-size:24px;font-weight:800;line-height:1.2;max-width:90%;margin-top:2px}
+.era i{font-style:normal;font-size:14px;opacity:.93;margin-top:6px;max-width:84%;line-height:1.45}
+.era .n{margin-top:auto;padding-top:12px;display:flex;gap:6px;flex-wrap:wrap;font-size:14px;font-weight:700}
+.era .n span{background:rgba(255,255,255,.22);padding:3px 11px;border-radius:99px}
+.era.gen{grid-column:1/-1;min-height:120px}
+#allEras{display:none;margin:12px 0 0;padding:8px 16px;border-radius:99px;border:2px solid #4f46e5;background:#eef2ff;color:#3730a3;font:inherit;font-weight:800;cursor:pointer}
+body:not(.hub) #allEras{display:inline-block}
+@media (max-width:640px){.eras{grid-template-columns:1fr 1fr;gap:10px}.era{min-height:150px;padding:14px 13px 12px;border-radius:18px}
+  .era b{font-size:18px;max-width:100%}.era i{display:none}.era .em{font-size:66px}.era .n{font-size:12.5px}}
+</style>
+<section id="erahub" aria-label="התקופות"><h2>🕰️ בוחרים תקופה</h2><p class="lead">מהאבות ועד גדולי הדורות האחרונים – לוחצים על תקופה, ובפנים בוחרים דמות וסוג חומר</p><div class="eras"><a class="era" style="--c:#be123c" href="s/avot.html" data-era="avot"><span class="em">🌳</span><span class="y">מאברהם אבינו ועד ימי בית ראשון</span><b>אבות, נביאים ומלכים</b><i>האבות והאמהות · משה רבנו · הנביאים · מלכי ישראל</i><span class="n"><span>2,573 חומרים</span><span>45 דמויות</span></span></a><a class="era" style="--c:#c2410c" href="s/zugot.html" data-era="zugot"><span class="em">⚖️</span><span class="y">עד ראשית המאה ה-1</span><b>אנשי כנסת הגדולה והזוגות</b><i>עזרא ונחמיה · שמעון הצדיק · הלל ושמאי</i><span class="n"><span>427 חומרים</span><span>18 דמויות</span></span></a><a class="era" style="--c:#6d28d9" href="s/tannaim.html" data-era="tannaim"><span class="em">📜</span><span class="y">עד 220 לספירה</span><b>תנאים</b><i>חכמי המשנה – רבי עקיבא, רבן יוחנן בן זכאי, רבי שמעון בר יוחאי</i><span class="n"><span>1,617 חומרים</span><span>44 דמויות</span></span></a><a class="era" style="--c:#0f766e" href="s/amoraim.html" data-era="amoraim"><span class="em">📖</span><span class="y">220–500</span><b>אמוראים</b><i>חכמי התלמוד בבבל ובארץ ישראל</i><span class="n"><span>168 חומרים</span><span>26 דמויות</span></span></a><a class="era" style="--c:#0e7490" href="s/savoraim.html" data-era="savoraim"><span class="em">🕯️</span><span class="y">500–689</span><b>סבוראים</b><i>רבנן סבוראי – חתימת התלמוד</i><span class="n"><span>11 חומרים</span><span>4 דמויות</span></span></a><a class="era" style="--c:#475569" href="s/geonim.html" data-era="geonim"><span class="em">🏛️</span><span class="y">589–1038</span><b>גאונים</b><i>ראשי הישיבות בבבל – רב סעדיה גאון, רב האי גאון</i><span class="n"><span>8 חומרים</span><span>7 דמויות</span></span></a><a class="era" style="--c:#15803d" href="s/rishonim.html" data-era="rishonim"><span class="em">📗</span><span class="y">1000–1500</span><b>ראשונים</b><i>רש״י, הרמב״ם, הרמב״ן, בעלי התוספות ועוד</i><span class="n"><span>209 חומרים</span><span>24 דמויות</span></span></a><a class="era" style="--c:#1d4ed8" href="s/acharonim.html" data-era="acharonim"><span class="em">📘</span><span class="y">1500–1900</span><b>אחרונים</b><i>מהשולחן ערוך ועד החפץ חיים</i><span class="n"><span>676 חומרים</span><span>71 דמויות</span></span></a><a class="era" style="--c:#a21caf" href="s/dor.html" data-era="dor"><span class="em">✡️</span><span class="y">המאה ה-20 ואילך</span><b>גדולי הדורות האחרונים</b><i>גדולי ישראל של הדורות האחרונים</i><span class="n"><span>2,800 חומרים</span><span>84 דמויות</span></span></a><a class="era gen" style="--c:#b45309" href="s/general.html" data-era="general"><span class="em">📚</span><b>כללי – גדולי ישראל בכל הדורות</b><i>חומרים על גדולי ישראל בכל הדורות</i><span class="n"><span>216 חומרים</span></span></a></div></section>
+<!-- gedolim-hub:end -->
 <div class="wrap">
+  <button id="allEras" type="button">← כל התקופות</button>
   <div class="tabs" id="tabs"></div>
   <div class="tabs sub" id="subtabs"></div>
   <div class="ctx"><span id="ctx" class="ctxt"></span>
@@ -702,5 +728,29 @@ getDocs(collection(db, "ratings")).then(s => s.forEach(d => ratingsCache.set(d.i
   .then(() => window.dispatchEvent(new Event("ratings-ready")));
 </script>
 <script type="module" src="https://www.kol-toda.co.il/lists/lists.js"></script>
+<!-- gedolim-hub:js --><script>
+(function () {
+  var home = !location.hash && !/\/s\/[^\/]+\.html$/.test(location.pathname);
+  if (home) document.body.classList.add("hub");
+  function go(k) {
+    document.body.classList.remove("hub");
+    if (typeof D !== "undefined" && D && D.items && typeof setTab === "function") setTab(k);
+    else location.hash = k;   // the catalog is still loading: it opens on the address' era
+    window.scrollTo({top: 0});
+  }
+  document.getElementById("erahub").addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-era]"); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); e.stopPropagation(); go(a.getAttribute("data-era"));
+  });
+  window.addEventListener("hashchange", function () {   // a #era link inside the page leaves the cards
+    var h = decodeURIComponent(location.hash.slice(1)).split("&sg=")[0];
+    if (h && document.body.classList.contains("hub")) go(h);
+  });
+  document.getElementById("allEras").addEventListener("click", function () {
+    document.body.classList.add("hub"); history.replaceState(null, "", location.pathname.replace(/s\/[^\/]+\.html$/, "")); window.scrollTo({top: 0});
+  });
+})();
+</script>
+<!-- /gedolim-hub:js -->
 </body>
 </html>
