@@ -69,6 +69,8 @@ footer a{color:var(--era)}
 .person{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--pc);border-radius:12px;padding:10px 12px;text-decoration:none}
 .person:hover{box-shadow:0 6px 16px rgba(31,35,51,.1)}
 .person b{font-size:1rem}.person small{display:block;color:var(--muted);font-size:.78rem}
+.person .pt{width:44px;height:44px;flex:0 0 44px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--pc);background:#fff}
+.person .nm{flex:1;min-width:0}
 .person .n{background:var(--chip);border-radius:999px;padding:1px 9px;font-size:.8rem;color:var(--muted);white-space:nowrap}
 @media (max-width:640px){
   h1{font-size:1.75rem}.hero{padding:14px 0 20px}
